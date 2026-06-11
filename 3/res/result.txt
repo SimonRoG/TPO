@@ -1,0 +1,39 @@
+processors=6
+
+Word stats, N=1441
+| mode | mean | stddev | min | max | ms |
+|---|---|---|---|---|---|
+| sequential | 5.76 | 2.96 | 1 | 19 | 0 |
+| parallel   | 5.76 | 2.96 | 1 | 19 | 0 |
+
+Word stats, N=2000000
+| mode | mean | stddev | min | max | ms |
+|---|---|---|---|---|---|
+| sequential | 8.00 | 4.32 | 1 | 15 | 9 |
+| parallel   | 8.00 | 4.32 | 1 | 15 | 13 |
+Speedup: 0.69x
+
+
+Merge sort, N=4,000,000
+| method | ms |
+|---|---|
+| Arrays.sort | 50 |
+| ForkJoin    | 62 |
+Correct: true
+Speedup: 0.81x
+
+
+| document | unique words |
+|---|---|
+| programming.txt | 198 |
+| databases.txt | 181 |
+| networks.txt | 184 |
+Common (16): across, algorithms, computer, control, data, distributed, information, into, modern, network, performance, software, speed, system, systems, that
+
+
+| keywords | found |
+|---|---|
+| algorithm, data | programming.txt, databases.txt |
+| packet, router | networks.txt |
+| recipe, ingredient | cooking.txt |
+| data, network, system | programming.txt, databases.txt, networks.txt |

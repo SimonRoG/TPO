@@ -1,0 +1,13 @@
+A computer network is a collection of interconnected devices that communicate to share data and resources. Networks range in scale from local area networks within a building to wide area networks spanning continents. The internet is a global network of networks that connects billions of computers and serves as the backbone of modern information exchange.
+
+The Transmission Control Protocol and Internet Protocol form the foundation of internet communication. Data is divided into packets that travel independently across the network. Each packet carries a source address and a destination address. Routers examine these addresses and forward each packet along the best available path using routing algorithms that consider network topology and link costs.
+
+A router is a networking device that connects multiple networks and directs data packets between them. Routing algorithms such as OSPF and BGP compute optimal paths based on network conditions. When a router receives a packet, it consults its routing table and forwards the packet to the next hop in the system.
+
+Network security protects data and computer systems from unauthorized access. Firewalls inspect incoming and outgoing traffic and block packets that violate security policies. Encryption algorithms transform data into ciphertext before transmission so that only authorized recipients can read the information. Virtual private networks create secure tunnels over public network infrastructure.
+
+The Domain Name System translates human-readable domain names into numeric IP addresses. DNS is implemented as a distributed database system organized in a hierarchy of name servers. When a computer needs to connect to a remote server, it queries a DNS resolver which returns the corresponding address from its stored information.
+
+Wireless networks transmit data using radio frequencies instead of physical cables. Mobile devices connect to base stations that relay data to the wired network infrastructure. Bandwidth and signal strength affect the speed and reliability of wireless data transmission across the system.
+
+Software-defined networking separates the control plane from the data plane. A centralized controller maintains a global view of the network topology and programs the behavior of individual network devices. This architecture simplifies network management and allows routing algorithms to be updated without replacing hardware. Monitoring systems collect network performance metrics and present information to administrators when anomalies are detected in the computer system.
